@@ -1,0 +1,54 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+h1 {
+  color: red;
+  font-size: 30px;
+}
+
+p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+}
+
+h2 {
+  color: blue;
+  font-size: 25px
+}
+
+h3 {
+  color: purple;
+  font-size: 20px
+}
+
+h4 {
+  color: green;
+  font-size: 20px
+}
+
+head> 
+  style>
+body {
+  background-color: #0B142B;
+}
+
+h4>Heading /h4>
+h4 id special>Heading/h4>
+ol.roman {
+  list-style :upper-roman;
+
+}
+<ol: class= roman>
+  {
+  <li>Sleep</li>
+  <li>Eat</li>
+  <li>Read</li>
+  <li>Play Video Games</li>
+  <li>Repeat</li>
+</ol>
+}
+  style>
+head>
+} 
